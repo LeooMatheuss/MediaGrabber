@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MediaGrabber
+GenericName=Download de vídeos
+Comment=Baixe vídeos do Instagram, YouTube, TikTok e X
+Exec=@PROJECT_DIR@/run.sh
+Path=@PROJECT_DIR@
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Network;Qt;
+Keywords=download;vídeo;instagram;youtube;tiktok;
+StartupWMClass=mediagrabber

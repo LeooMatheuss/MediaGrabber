@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediagrabber"
+version = "1.0.0"
+description = "Aplicação desktop para download de vídeos (Instagram, YouTube, TikTok, X)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6==6.12.0",
+    "yt-dlp[default]==2026.8.19",
+    "curl-cffi==0.16.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "pytest-qt==4.5.0"]
+
+[project.gui-scripts]
+mediagrabber = "mediagrabber.app.main:main"
+
+[tool.setuptools.packages.find]
+include = ["mediagrabber*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: testes que acessam a internet e fazem downloads reais (desativados por padrão)",
+]
+addopts = "-m 'not integration'"
+qt_api = "pyside6"
