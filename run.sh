@@ -8,4 +8,7 @@ if [ ! -x .venv/bin/python ]; then
   exit 1
 fi
 
+# Silencia avisos internos do Qt no Wayland (portal/método de entrada) que não afetam o uso.
+export QT_LOGGING_RULES="${QT_LOGGING_RULES:-qt.qpa.services=false;qt.qpa.wayland.textinput=false}"
+
 exec .venv/bin/python -m mediagrabber "$@"
