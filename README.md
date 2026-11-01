@@ -1,5 +1,7 @@
 # MediaGrabber
 
+<p align="center"><img src="mediagrabber/assets/icon-256.png" alt="MediaGrabber" width="128"></p>
+
 Aplicativo desktop para Linux (Ubuntu) para download de vídeos de plataformas online.
 Prioridade para **Instagram** (Reels, vídeos do feed e perfis públicos), com suporte também a
 **YouTube**, **TikTok** e **X (Twitter)**.

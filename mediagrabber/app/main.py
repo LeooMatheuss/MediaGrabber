@@ -49,6 +49,13 @@ def main(argv: list[str] | None = None) -> int:
     app.setDesktopFileName(APP_ID)
     app.setStyle("Fusion")
     app.setStyleSheet(STYLESHEET)
+
+    from PySide6.QtGui import QIcon
+    from pathlib import Path
+
+    icon = Path(__file__).resolve().parent.parent / "assets" / "icon-256.png"
+    if icon.exists():
+        app.setWindowIcon(QIcon(str(icon)))
     try:
         service = build_service(paths)
     except Exception as exc:  # noqa: BLE001
